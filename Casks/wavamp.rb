@@ -1,6 +1,6 @@
 cask "wavamp" do
-  version "1.3.0"
-  sha256 "2b7552c8e5fa5ccaa9734ada95d1a20933f3a529eb2ef493822237cd63f046fd"
+  version "1.4.0"
+  sha256 "07da2e2893aa73941b61e945e4ad739ffdaeaef6829b8f3d95a47dc6263d7067"
 
   url "https://github.com/erikgv2024/homebrew-tap/releases/download/v#{version}/Wavamp-#{version}.dmg"
   name "Wavamp"
